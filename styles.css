@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(148, 52, 52);
+    
+}
+
+#title-banner {
+    background-color: goldenrod;
+    font-size: 48px;
+    color: black;
+    padding: 0.5em;
+    text-align: center;
+    margin: 0;
+}
